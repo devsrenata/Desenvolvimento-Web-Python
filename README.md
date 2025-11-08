@@ -18,10 +18,5 @@ Desenvolvimento-Web-Python/
 ├── app.py ← Arquivo principal da aplicação
 └── templates/ ← Pasta com arquivos HTML de template
 
-yaml
-Copiar código
-*(Edite se houver mais arquivos ou pastas adicionados posteriormente)*
-
----
 
 
